@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-log-tailer"
+version = "0.1.1"
+description = "Lightweight Python CLI utility (b379e6) for log tailer with clean stdout formatting."
+authors = [{ name = "taylorphillips" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+log-tailer = "log_tailer.cli:main"
